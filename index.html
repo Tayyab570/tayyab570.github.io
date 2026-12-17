@@ -71,7 +71,7 @@ nav ul a:hover{opacity:1;color:var(--red)}
     <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
     <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
   </button>
-  <a class="btn nav-cv" href="assets/Muhammad_Tayyab_CV.pdf" target="_blank" rel="noopener">CV</a>
+  <a class="btn nav-cv" href="Muhammad_Tayyab_CV.pdf" target="_blank" rel="noopener">CV</a>
 </div></nav>
 
 <style>
@@ -122,7 +122,7 @@ nav ul a:hover{opacity:1;color:var(--red)}
       <p class="lead">Computer Science student in Rawalpindi, building full-stack web apps and Python tools — from REST APIs and databases to AI smart glasses for blind users.</p>
       <div class="acts">
         <a class="btn" href="#projects">Explore <span aria-hidden="true">→</span></a>
-        <a class="btn solid" href="assets/Muhammad_Tayyab_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn solid" href="Muhammad_Tayyab_CV.pdf" target="_blank" rel="noopener">Download CV</a>
       </div>
     </div>
   </div>
@@ -155,7 +155,7 @@ nav ul a:hover{opacity:1;color:var(--red)}
 <section class="about" id="about">
   <div class="wrap">
     <div class="photo rv"><div class="tilt">
-      <img src="assets/profile.jpg" alt="Muhammad Tayyab">
+      <img src="profile.jpg" alt="Muhammad Tayyab">
       <div class="tag">Open to internships</div>
     </div></div>
     <div>
@@ -195,7 +195,7 @@ nav ul a:hover{opacity:1;color:var(--red)}
     <div class="rv"><div class="kick">Experience</div><span class="rule"></span></div>
     <div class="sec-h rv"><h2>Where I've <em>worked</em></h2></div>
     <div class="xcard">
-      <div class="shot tilt rv"><div class="bar"><i></i><i></i><i></i></div><img src="assets/tcci.jpg" alt="Home page of the TCCI Community membership website"></div>
+      <div class="shot tilt rv"><div class="bar"><i></i><i></i><i></i></div><img src="tcci.jpg" alt="Home page of the TCCI Community membership website"></div>
       <div class="rv" style="--d:.15s">
         <div class="role">Web Development Intern</div>
         <h3>TCCI Community</h3>
@@ -345,10 +345,10 @@ const fine=matchMedia('(pointer: fine)').matches;
 const glasses=`<svg viewBox="0 0 240 120" fill="none" stroke-width="5" stroke-linecap="round"><path d="M18 46h204" stroke="#4fa98d"/><rect x="26" y="40" width="80" height="52" rx="22" stroke="#4fa98d"/><rect x="134" y="40" width="80" height="52" rx="22" stroke="#4fa98d"/><path d="M106 60q14-12 28 0" stroke="#4fa98d"/><circle class="blink" cx="66" cy="66" r="9" fill="#e4141c" stroke="none"/><path d="M174 56v20M164 66h20" stroke="#e4141c"/><path d="M8 30q10-14 26-10M232 30q-10-14-26-10" stroke="#4fa98d" stroke-width="3"/></svg>`;
 const attend=`<svg class="draw" viewBox="0 0 240 150" fill="none" stroke-width="4" stroke-linecap="round"><rect x="40" y="18" width="160" height="118" rx="14" stroke="#4fa98d"/><path d="M40 46h160" stroke="#4fa98d"/><path d="M78 8v20M162 8v20" stroke="#4fa98d"/>${[0,1,2].map(r=>[0,1,2,3].map(c=>{const x=58+c*36,y=60+r*24,on=(r*4+c)%3!==1,dl=`style="animation-delay:${(r*4+c)*.12}s"`;return on?`<path ${dl} d="M${x} ${y+6}l6 6 12-14" stroke="#4fa98d"/>`:`<path ${dl} d="M${x+2} ${y}l12 12M${x+14} ${y}l-12 12" stroke="#e4141c"/>`}).join('')).join('')}</svg>`;
 const P=[
- {t:'Roshni AI',m:'Final Year Project · 2026–27',img:'<img class="logo-img" src="assets/roshni.jpg" alt="Roshni AI logo: AI smart glasses for the visually impaired">',bg:'#012982',d:'Affordable, offline-first smart glasses for visually impaired people: obstacle warnings, Urdu/English text read aloud, and SOS alerts with GPS location. I built the face recognition, button controller and SOS modules.',c:['Python','YOLOv8','OpenCV','Raspberry Pi']},
- {t:'BookNook Books',m:'ETL pipeline & dashboard · 2026',img:'<img src="assets/booknook.jpg" alt="BookNook Books sales dashboard built in Streamlit">',d:'Python ETL script that cleans raw orders, fixes mixed date formats and loads them into PostgreSQL, plus charts, a customer map and a Streamlit dashboard to decide which category to prioritize.',c:['Python','pandas','PostgreSQL','SQLAlchemy','Streamlit'],l:'https://github.com/Tayyab570/booknook-books-etl-dashboard'},
- {t:'Coffee Shop Sales Dashboard',m:'Excel dashboard · 2026',img:'<img src="assets/coffee.jpg" alt="Excel dashboard of coffee shop revenue by month, weekday, hour and product category">',d:'Interactive Excel dashboard on 149,116 transactions from 3 New York stores (Jan–Jun 2023), built in a guided Maven Analytics project. Revenue grew 103.8% over six months, and coffee and tea made up 66.7% of sales.',c:['Excel','Pivot tables','Slicers','Charts'],l:'https://github.com/Tayyab570/coffee-shop-sales-excel-dashboard'},
- {t:'Student Attendance System',m:'Web app · 2025',img:'<img src="assets/attendance.jpg" alt="Attendance summary report page with attendance percentage bars for each student">',d:'A PHP web app to replace paper attendance, with separate admin and student logins: manage student records, mark attendance for a class and see each student’s attendance percentage in a report.',c:['PHP','JavaScript','HTML','CSS'],l:'https://github.com/Tayyab570/smart-T3A_attendance_management_system'}
+ {t:'Roshni AI',m:'Final Year Project · 2026–27',img:'<img class="logo-img" src="roshni.jpg" alt="Roshni AI logo: AI smart glasses for the visually impaired">',bg:'#012982',d:'Affordable, offline-first smart glasses for visually impaired people: obstacle warnings, Urdu/English text read aloud, and SOS alerts with GPS location. I built the face recognition, button controller and SOS modules.',c:['Python','YOLOv8','OpenCV','Raspberry Pi']},
+ {t:'BookNook Books',m:'ETL pipeline & dashboard · 2026',img:'<img src="booknook.jpg" alt="BookNook Books sales dashboard built in Streamlit">',d:'Python ETL script that cleans raw orders, fixes mixed date formats and loads them into PostgreSQL, plus charts, a customer map and a Streamlit dashboard to decide which category to prioritize.',c:['Python','pandas','PostgreSQL','SQLAlchemy','Streamlit'],l:'https://github.com/Tayyab570/booknook-books-etl-dashboard'},
+ {t:'Coffee Shop Sales Dashboard',m:'Excel dashboard · 2026',img:'<img src="coffee.jpg" alt="Excel dashboard of coffee shop revenue by month, weekday, hour and product category">',d:'Interactive Excel dashboard on 149,116 transactions from 3 New York stores (Jan–Jun 2023), built in a guided Maven Analytics project. Revenue grew 103.8% over six months, and coffee and tea made up 66.7% of sales.',c:['Excel','Pivot tables','Slicers','Charts'],l:'https://github.com/Tayyab570/coffee-shop-sales-excel-dashboard'},
+ {t:'Student Attendance System',m:'Web app · 2025',img:'<img src="attendance.jpg" alt="Attendance summary report page with attendance percentage bars for each student">',d:'A PHP web app to replace paper attendance, with separate admin and student logins: manage student records, mark attendance for a class and see each student’s attendance percentage in a report.',c:['PHP','JavaScript','HTML','CSS'],l:'https://github.com/Tayyab570/smart-T3A_attendance_management_system'}
 ];
 const c3=document.getElementById('c3');
 c3.innerHTML=P.map((p,i)=>`<div class="slot" data-i="${i}"><article class="pcard tilt"><div class="pimg"${p.bg?` style="background:${p.bg}"`:''}>${p.img}</div><div class="pbody"><div class="meta">${p.m}</div><h3>${p.t}</h3><p>${p.d}</p>${p.l?`<a class="plink" href="${p.l}" target="_blank" rel="noopener">View code →</a>`:''}<ul class="chips">${p.c.map(x=>`<li>${x}</li>`).join('')}</ul></div></article></div>`).join('');
@@ -382,14 +382,14 @@ const S=[
 document.getElementById('sgrid').innerHTML=S.map(([h,a],i)=>`<div class="sbox rv" style="--d:${(i%3)*.1}s"><h3>${h}</h3><ul class="chips">${a.map((x,j)=>`<li style="transition-delay:${.3+j*.06}s">${x}</li>`).join('')}</ul></div>`).join('');
 
 const C=[
- {t:'IBM Data Analyst Professional Certificate',by:'IBM · Coursera (11 courses)',d:'Aug 2026',img:'assets/cert-ibm-data-analyst.jpg',v:'https://coursera.org/verify/professional-cert/MDKK0PPLAX5R'},
- {t:'Data Analysis and Visualization with Power BI',by:'Microsoft · Coursera',d:'Sep 2026',img:'assets/cert-powerbi.jpg',v:'https://coursera.org/verify/93I10MY38Q4X'},
- {t:'Introduction to Cybersecurity Careers',by:'IBM · Coursera',d:'Jul 2026',img:'assets/cert-ibm-cyber-careers.jpg',v:'https://www.credly.com/badges/44e20211-c182-43c7-acf8-c41eaed59e04'},
+ {t:'IBM Data Analyst Professional Certificate',by:'IBM · Coursera (11 courses)',d:'Aug 2026',img:'cert-ibm-data-analyst.jpg',v:'https://coursera.org/verify/professional-cert/MDKK0PPLAX5R'},
+ {t:'Data Analysis and Visualization with Power BI',by:'Microsoft · Coursera',d:'Sep 2026',img:'cert-powerbi.jpg',v:'https://coursera.org/verify/93I10MY38Q4X'},
+ {t:'Introduction to Cybersecurity Careers',by:'IBM · Coursera',d:'Jul 2026',img:'cert-ibm-cyber-careers.jpg',v:'https://www.credly.com/badges/44e20211-c182-43c7-acf8-c41eaed59e04'},
  {t:'Introduction to Cybersecurity',by:'Cisco · Digital badge',d:'Mar 2026',badge:1,v:'https://www.credly.com/badges/ac193c20-b597-470b-8f02-ba728ba632e3/linked_in_profile'},
- {t:'Claude 101',by:'Anthropic · Certificate of completion',d:'',img:'assets/cert-claude101.jpg'}
+ {t:'Claude 101',by:'Anthropic · Certificate of completion',d:'',img:'cert-claude101.jpg'}
 ];
 const shield='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>';
-document.getElementById('certs').innerHTML=C.map((c,i)=>`<div class="cert tilt rv" style="--d:${(i%4)*.08}s">${c.badge?`<a class="badge" href="${c.v}" target="_blank" rel="noopener" aria-label="View Cisco badge on Credly"><img class="clogo" src="assets/cisco-logo.png" alt="Cisco logo"><small>Digital badge</small></a>`:`<button class="thumb" data-img="${c.img}" aria-label="View ${c.t} certificate larger"><img src="${c.img}" alt="${c.t} certificate" loading="lazy"></button>`}<div class="info"><b>${c.t}</b><span>${c.by}${c.d?' · '+c.d:''}</span>${c.v?`<a class="ver" href="${c.v}" target="_blank" rel="noopener">Verify ↗</a>`:''}</div></div>`).join('');
+document.getElementById('certs').innerHTML=C.map((c,i)=>`<div class="cert tilt rv" style="--d:${(i%4)*.08}s">${c.badge?`<a class="badge" href="${c.v}" target="_blank" rel="noopener" aria-label="View Cisco badge on Credly"><img class="clogo" src="cisco-logo.png" alt="Cisco logo"><small>Digital badge</small></a>`:`<button class="thumb" data-img="${c.img}" aria-label="View ${c.t} certificate larger"><img src="${c.img}" alt="${c.t} certificate" loading="lazy"></button>`}<div class="info"><b>${c.t}</b><span>${c.by}${c.d?' · '+c.d:''}</span>${c.v?`<a class="ver" href="${c.v}" target="_blank" rel="noopener">Verify ↗</a>`:''}</div></div>`).join('');
 const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
 document.getElementById('certs').addEventListener('click',e=>{const b=e.target.closest('.thumb');if(!b)return;lbImg.src=b.dataset.img;lbImg.alt=b.getAttribute('aria-label');try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
 document.getElementById('lbClose').onclick=()=>lb.close();
